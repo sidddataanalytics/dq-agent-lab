@@ -1,0 +1,21 @@
+# Project settings file, read by pip and pytest.
+# AS400 analogy: like the attributes on a CRTPGM command, written down once.
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dq-agent-lab"
+version = "0.1.0"
+description = "Learning project: a data-quality agent that checks a table and explains problems in plain English."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # project code uses only the Python standard library
+
+[tool.setuptools.packages.find]
+where = ["src"]  # "src layout": the package lives in src/dq_lab
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]  # lets tests "import dq_lab" without installing the package
+testpaths = ["tests"]

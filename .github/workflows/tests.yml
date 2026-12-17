@@ -1,0 +1,38 @@
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  working-code:
+    name: working code
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # These tests do not depend on the learner's stubs, so they must pass.
+      - run: pytest tests/test_sample_data.py -v
+
+  learner-progress:
+    name: learner progress
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Stubs raise NotImplementedError until the learner writes them,
+    # so this job is allowed to fail. Read its log to see progress.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -v

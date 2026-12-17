@@ -1,0 +1,12 @@
+[
+  {"rule": "not_null", "column": "account_id", "description": "Every account must have an ID."},
+  {"rule": "not_null", "column": "customer_name", "description": "Every account must have a customer name."},
+  {"rule": "not_null", "column": "country", "description": "Every account must have a country."},
+  {"rule": "not_null", "column": "balance", "description": "Every account must have a balance."},
+  {"rule": "not_null", "column": "status", "description": "Every account must have a status."},
+  {"rule": "not_null", "column": "opened_date", "description": "Every account must have an opening date."},
+  {"rule": "unique", "column": "account_id", "description": "No two accounts may share an ID."},
+  {"rule": "in_range", "column": "balance", "low": 0, "high": 1000000, "description": "Balance must be between 0 and 1,000,000."},
+  {"rule": "allowed_values", "column": "status", "allowed": ["active", "closed", "dormant"], "description": "Status must be active, closed or dormant."},
+  {"rule": "date_format", "column": "opened_date", "description": "Opening date must be a real date written YYYY-MM-DD."}
+]

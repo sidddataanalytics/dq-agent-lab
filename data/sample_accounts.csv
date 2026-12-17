@@ -1,0 +1,51 @@
+account_id,customer_name,country,balance,status,opened_date
+ACC1001,Synthetic Customer 01,France,8019.37,active,2016-02-06
+ACC1002,Synthetic Customer 02,Brazil,15938.74,dormant,2017-03-11
+ACC1003,Synthetic Customer 03,Mexico,23857.11,closed,2018-04-16
+ACC1004,Synthetic Customer 04,Germany,31776.48,active,2019-05-21
+ACC1005,Synthetic Customer 05,Canada,39695.85,active,2020-06-26
+ACC1006,Synthetic Customer 06,Kenya,47614.22,active,2021-07-03
+ACC1007,Synthetic Customer 07,United Kingdom,55533.59,dormant,2022-08-08
+ACC1008,,Japan,63452.96,closed,2023-09-13
+ACC1009,Synthetic Customer 09,Australia,71371.33,active,2024-10-18
+ACC1010,Synthetic Customer 10,India,79290.70,active,2015-11-23
+ACC1011,Synthetic Customer 11,France,87209.07,active,2016-12-28
+ACC1012,Synthetic Customer 12,Brazil,128.44,dormant,2017-01-05
+ACC1013,Synthetic Customer 13,Mexico,8047.81,closed,2018-02-10
+ACC1014,Synthetic Customer 14,Germany,15966.18,active,2019-03-15
+ACC1015,Synthetic Customer 15,Canada,-250.00,active,2020-04-20
+ACC1016,Synthetic Customer 16,Kenya,31804.92,active,2021-05-25
+ACC1017,Synthetic Customer 17,United Kingdom,39723.29,dormant,2022-06-02
+ACC1018,Synthetic Customer 18,Japan,47642.66,closed,2023-07-07
+ACC1019,Synthetic Customer 19,,55561.03,active,2024-08-12
+ACC1020,Synthetic Customer 20,India,63480.40,active,2015-09-17
+ACC1021,Synthetic Customer 21,France,71399.77,active,2016-10-22
+ACC1022,Synthetic Customer 22,Brazil,79318.14,dormant,2017-11-27
+ACC1012,Synthetic Customer 23,Mexico,87237.51,closed,2018-12-04
+ACC1024,Synthetic Customer 24,Germany,156.88,active,2019-01-09
+ACC1025,Synthetic Customer 25,Canada,8075.25,active,2020-02-14
+ACC1026,Synthetic Customer 26,Kenya,15994.62,active,2021-03-19
+ACC1027,Synthetic Customer 27,United Kingdom,23913.99,dormant,2022-04-24
+ACC1028,Synthetic Customer 28,Japan,31832.36,closed,2023-05-01
+ACC1029,Synthetic Customer 29,Australia,39751.73,active,2024-06-06
+ACC1030,Synthetic Customer 30,India,47670.10,active,2015-07-11
+ACC1031,Synthetic Customer 31,France,55589.47,active,2016-08-16
+ACC1032,Synthetic Customer 32,Brazil,63508.84,dormant,2017-09-21
+ACC1033,Synthetic Customer 33,Mexico,71427.21,closed,2018-10-26
+ACC1034,Synthetic Customer 34,Germany,79346.58,active,2019-11-03
+ACC1035,Synthetic Customer 35,Canada,87265.95,active,2020-12-08
+ACC1036,Synthetic Customer 36,Kenya,184.32,active,2021-01-13
+ACC1037,Synthetic Customer 37,United Kingdom,8103.69,dormant,2022-02-18
+ACC1038,Synthetic Customer 38,Japan,16022.06,suspended,2023-03-23
+ACC1039,Synthetic Customer 39,Australia,23941.43,active,2024-04-28
+ACC1040,Synthetic Customer 40,India,31860.80,active,2015-05-05
+ACC1041,Synthetic Customer 41,France,39779.17,active,17/03/2021
+ACC1042,Synthetic Customer 42,Brazil,47698.54,dormant,2017-07-15
+ACC1043,Synthetic Customer 43,Mexico,55617.91,closed,2018-08-20
+ACC1044,Synthetic Customer 44,Germany,,active,2019-09-25
+ACC1045,Synthetic Customer 45,Canada,71455.65,active,2020-10-02
+ACC1046,Synthetic Customer 46,Kenya,79374.02,active,2021-11-07
+ACC1030,Synthetic Customer 47,United Kingdom,87293.39,dormant,2022-12-12
+ACC1048,Synthetic Customer 48,Japan,212.76,closed,2023-01-17
+ACC1049,Synthetic Customer 49,Australia,8131.13,active,2024-02-22
+ACC1050,Synthetic Customer 50,India,16050.50,active,2015-03-27
